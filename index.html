@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LunaSleep — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b18;
+      --card: #12172d;
+      --border: #252c4a;
+      --text: #eef1ff;
+      --muted: #a6b0d6;
+      --accent: #7c72ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 { margin-top: 0; font-size: 1.9rem; color: #ffffff; }
+    h2 { margin-top: 1.8rem; font-size: 1.2rem; color: #c7c4ff; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 24px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — LunaSleep</h1>
+    <p class="meta">Effective date: December 1, 2026 &bull; Package: <code>app.lunasleep.tracker</code></p>
+
+    <p>
+      <strong>LunaSleep</strong> is designed with a local-first privacy architecture. We do not operate user accounts,
+      cloud servers, or third-party advertising/tracking SDKs.
+    </p>
+
+    <h2>1. Information Processed Locally on Your Device</h2>
+    <ul>
+      <li><strong>Sleep Audio &amp; Acoustic Events:</strong> When you start a sleep tracking session, LunaSleep uses your device microphone to detect ambient noise levels and save short snoring or sleep-talk audio clips locally in app-private storage.</li>
+      <li><strong>Sleep History &amp; Preferences:</strong> Your sleep sessions, sleep scores, wake-up moods, notes, alarm schedules, bedtime goals, and app settings (including selected language) are stored exclusively on your device.</li>
+      <li><strong>Manual Backups:</strong> If you export a JSON backup from Settings, you choose where to copy or save it. JSON backups contain settings and sleep history metadata and do not include WAV audio recordings.</li>
+    </ul>
+
+    <h2>2. Data Sharing &amp; Third Parties</h2>
+    <p>
+      LunaSleep <strong>does not sell, rent, upload, or share</strong> your personal data or audio recordings with any third party.
+      All audio processing and sleep stage estimation happen offline on your device.
+    </p>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only during active sleep tracking sessions when you grant permission, to analyze ambient sound and record sleep audio clips.</li>
+      <li><strong>Notifications &amp; Exact Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used to display ongoing sleep tracking controls, bedtime reminders, and morning/smart alarms.</li>
+      <li><strong>Foreground Service &amp; Wake Lock:</strong> Keeps sleep tracking and scheduled alarms reliable while the screen is off.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      You have full control over your data at all times. You can delete individual audio clips, clear or restore sleep history inside Settings, or uninstall the app to permanently remove all locally stored data.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      LunaSleep does not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us via GitHub at
+      <a href="https://github.com/duythang21212000-sys/lunasleep-privacy">github.com/duythang21212000-sys/lunasleep-privacy</a>.
+    </p>
+  </main>
+</body>
+</html>
